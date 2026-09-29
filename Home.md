@@ -8,7 +8,7 @@ In 1984 a probe orbiting Europa spots an alien fleet. It belongs to **the Remnan
 
 ## Browse
 
-| Category | |
+| Category | Articles |
 |---|---|
 | **[Species](Species)** | [Humanity](Humanity) · [The Remnants](The-Remnants) · [Conglomerate Species A](Conglomerate-Species-A) · [The Virulon](The-Virulon) · [Resonant Virulon](Resonant-Virulon) · [Sonorous Leviathan](Sonorous-Leviathan) · [The Ultimate Threat](The-Ultimate-Threat) |
 | **[Factions](Factions)** | [Remnant-Human Alliance](Remnant-Human-Alliance) · [Opposition Bloc](Opposition-Bloc) · [The Conglomerate](The-Conglomerate) · [The Survivors](The-Survivors) |
