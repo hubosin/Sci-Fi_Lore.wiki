@@ -1,35 +1,47 @@
-**Rule:** anything that is physically possible.
+Technology in this universe is limited to **what is physically possible**.
 
-## Pages
+## Mechs and bodies
 
-- [FTL](FTL) — wormholes, Alcubierre drive, who uses what
-- [Propulsion](Propulsion) — Orion drive, photon drive
-- [Laser Weapons](Laser-Weapons) — small/medium/large systems, defending against lasers, shields
-- [RHHM and The Ring](RHHM-and-The-Ring) — the Remnant-Human Habitat Maker
-- [Vehicles and Weapons](Vehicles-and-Weapons) — MAKS, Athmai, Groundbreaker
 - [Mechs](Mechs)
+  - [First-Generation Mechs](First-Generation-Mechs)
+  - [Later-Generation Mechs](Later-Generation-Mechs)
 - [Remnant Shells](Remnant-Shells)
-- [Other Technology](Other-Technology) — solar gravitational lens, laser-engraved data, universal time, reactors, and nonsense
+
+## Travel
+
+- [FTL](FTL): [Alcubierre Drive](Alcubierre-Drive) · [Stargates](Stargates) · [Wormhole Engine](Wormhole-Engine)
+- [Propulsion](Propulsion): [Nuclear-Thermal](Nuclear-Thermal-Propulsion) · [Orion Drive](Orion-Drive) · [Photon Drive](Photon-Drive)
+- [Vehicles](Vehicles)
+
+## Weapons and defence
+
+- [Laser Weapons](Laser-Weapons)
+- [Reflective Shields](Reflective-Shields)
+
+## Science and society
+
+- [Solar Gravitational Lens](Solar-Gravitational-Lens)
+- [RHHM](RHHM)
+- [Laser-Engraved Data](Laser-Engraved-Data)
+- [Universal Time](Universal-Time)
+- [Stasis](Stasis)
+- [Mental Inhibitor](Mental-Inhibitor)
 
 ## Species tech ratings
 
-Rate each species by tech level: **1** = pre-industrial, **10** = FTL-capable. (Real humanity scores **4.5**.)
+Species are rated from **1** (pre-industrial) to **10** (FTL-capable). Real-world humanity scores **4.5**.
 
 | Species | Rating |
 |---|---|
 | Humanity (real world) | 4.5 |
 | [The Virulon](The-Virulon) | 7 |
-| [Humanity](Humanity) (in-universe) | *TODO* |
-| [The Remnants](The-Remnants) | *TODO* |
-| [The Conglomerate](The-Conglomerate) | *TODO* |
 
 ## Power and production
 
-| Faction | Power sources and manufacturing |
+| Faction | Power sources |
 |---|---|
-| [The Conglomerate](The-Conglomerate) | Dyson spheres, other captured technology |
-| [The Virulon](The-Virulon) | Fusion reactors on massive space installations and surface bases; fission reactors in smaller craft; crystal/nuclear diamond batteries for storage |
-| [Humanity](Humanity) | Fusion and solar for spacecraft; fusion and wind on planets; radioisotope thermoelectric generators for specialised craft |
-| [The Remnants](The-Remnants) | *TODO* |
+| [The Conglomerate](The-Conglomerate) | Dyson spheres, captured technology |
+| [The Virulon](The-Virulon) | Fusion reactors on massive space installations and surface bases, fission reactors in smaller craft, crystal/nuclear diamond batteries for storage |
+| [Humanity](Humanity) | Fusion and solar for spacecraft, fusion and wind on planets, radioisotope thermoelectric generators for specialised craft |
 
-Fusion would mostly be used in large, stationary applications. It's possible in small things like mechs, but **fission** is a better fit for those.
+**Fusion** is mainly used in large, stationary installations. It's possible in something as small as a mech, but **fission** is the better fit there.

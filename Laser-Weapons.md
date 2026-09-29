@@ -1,61 +1,28 @@
-Part of [Technology](Technology).
+Lasers in this universe have **realistic** power output and firing-device size. Small arms still fire bullets, fire and explosives. Lasers are mounted on vehicles, aircraft, ships, satellites and ground installations.
 
-Lasers as weapons — but **realistic** in power output and in the size of the device that fires them. Small-scale weapons would likely still use bullets, fire, explosions, etc., like modern weapons, while more advanced weapons would sit on larger ships or ground facilities.
+## Classes
 
-> **TODO:** Expand laser technology use.
+| Class | Mounts | Uses | Power |
+|---|---|---|---|
+| **Small** | Shoulder- or vehicle-mounted, small/light aircraft | Point defence like CIWS against guided missiles and large-calibre (~50 mm+) shells. Very poor offensive capability | ~75–200 kW |
+| **Medium** | Small vessels, satellites, dedicated vehicles, large aircraft | Intercepting aircraft, light or unarmoured vehicles, cruise missiles, ballistic missiles in the boost stage; space-to-space warfare | ~1–10 MW |
+| **Large** | Vessels, ground installations | Everything above, plus piercing some armour, killing ballistic missiles in the terminal stage, and damaging satellites. At ~100 MW they can destroy satellites and small spacecraft | 25+ MW |
 
-*Each category notes its real-world inspiration.*
+## Defences against lasers
 
-## Small systems
+- **Mirrors:** they have to be flawless, so they're mainly useful on spacecraft
+- **Reflective coatings:** far more practical, and effective in atmosphere
+- **Weather:** fog, rain and cloud all blunt lasers
+- **Smoke:** reusable smoke systems on surface vehicles and aircraft
 
-Shoulder- or vehicle-mounted, small/light aircraft. *(Inspired by: MBTs & EW-25 from Nuclear Option, various vehicle-mounted anti-drone lasers.)*
+## Fighting against laser defences
 
-- Used like a traditional CIWS to destroy inbound projectiles
-- Useful against guided missiles and large-calibre (~50 mm+) shells
-- Very poor offensive capability
-- Power output ~75–200 kW
-
-## Medium systems
-
-Small vessels, satellites, dedicated vehicles, large aircraft. *(Inspired by: Centurion C-RAM, Boeing YAL-1.)*
-
-- Interceptor for aircraft, or against smaller/unarmoured vehicles
-- Can be mounted on satellites for space-to-space warfare
-- Useful against cruise missiles and ballistic missiles in the boost stage
-- Power output ~1–10 MW
-
-## Large systems
-
-Vessels, ground-based. *(Inspired by: AEGIS & AEGIS Ashore, US Navy HELIOS.)*
-
-- Useful in all the cases above
-- Can pierce certain types/thicknesses of armour, depending on power
-- Useful against ballistic missiles in the terminal stage, or for damaging satellites
-- Incredibly powerful (~100 MW) systems could hard-kill satellites and small spacecraft
-- Power output 25+ MW
-
-## Defending against lasers
-
-- **Mirrors** — not great; they have to be perfect. Probably only useful for spacecraft.
-- **Reflective coatings** — mirrors but better, and actually useful in atmosphere.
-- **Weather** — fog, precipitation, clouds.
-- **Smoke** — would need to be more common/reusable for surface vehicles; aircraft would need a way to use it too.
-
-## Fighting against lasers
-
-- Aircraft are more effective in bad weather
-- Traditional decoys could work for vehicles, depending on guidance
-- Swarm tactics (think Shahed-136s)
+- Flying aircraft in bad weather
+- Traditional decoys, depending on the guidance system
+- Swarm tactics with large numbers of cheap drones
 - Fast munitions
-- Heat-repellent/resistant construction
+- Heat-resistant construction
 
-## Other ideas
+## See also
 
-- Sun-pumped lasers
-- [Project Excalibur](https://en.wikipedia.org/wiki/Project_Excalibur)-style weaponry?
-
-## Reflective shields
-
-Using the 100% reflection property of certain materials, a shield could be shaped so that **harsh angles face the enemy** — hitting it head-on would be the only way through. If it's energy-based, pushing more power into it could vaporise all incoming physical damage. (The [Remnants](The-Remnants) already have basic reflective energy shields.)
-
-> **TODO:** Expand shielding with this and other possible methods.
+- [Reflective Shields](Reflective-Shields)

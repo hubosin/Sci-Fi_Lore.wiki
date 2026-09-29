@@ -1,75 +1,61 @@
-**Timeline:** Canon · **Tech rating:** 7 ([scale](Technology#species-tech-ratings)) · **Made up of:** a single species with sub-factions
+**Homeworld:** Kepler-186f ("Adecron") · **Tech rating:** 7 ([scale](Technology#species-tech-ratings)) · **Government:** absolute monarchy · **Timeline:** Canon
 
-## Species (A) — the Virulon
+A carbon-based species that remade itself through bioengineering and rules an empire of enslaved species. The Virulon are one species split by a civil war with the [Resonant Virulon](Resonant-Virulon).
 
-### Appearance
+## Biology
 
-What they originally looked like (one of these two):
+The Virulon come from [Kepler-186f](Kepler-186f), called **Adecron** (*Add-Eh-Cur-On*) in their language. They store large amounts of oxygen in their bodies and resist high temperatures, thanks both to their homeworld and to biological enhancement.
 
-<img src="images/mood-virulon-11.png" height="260"> <img src="images/mood-virulon-12.png" height="260">
+Thousands of years of bioengineering have left them looking less like their original species and more like **fleshy abominations**: enhanced senses, extra or modified limbs, and extreme mental capacity.
 
-After bioengineering:
+- **Lifespan:** 100–120 human years (300+ Kepler-186f years)
+- **Offspring:** usually only one or two
+- **Population:** fewer than 1,000 true Virulon per planet. Their numbers are tiny for their civilisation's size, but their industrial capacity and armies are huge because they are built from slaves.
 
-<img src="images/mood-virulon-1.png" height="170"> <img src="images/mood-virulon-5.png" height="170"> <img src="images/mood-virulon-7.png" height="170">
+## Bioengineering
 
-*(Totally not pirated images.)* More references on the [Moodboard](Moodboard#virulon-ideas).
+Every young Virulon goes through an extreme set of tests on the homeworld to decide which biological and mechanical improvements they need. Each is then assigned a job by their planet's foreman and receives more augments suited to it:
 
-### Description
+| Role | Typical augments |
+|---|---|
+| Commanders | Improved senses, extra or better organs |
+| Starship pilots | Extra limbs, larger lungs, better temperature resistance for space exposure |
+| All Virulon | Stronger immune systems, strength, vastly improved mental capacity |
 
-The Virulon come from **Kepler-186f**, which they call **"Adecron"** (*Add-Eh-Cur-On*, for you human nerds). They're carbon-based but have adapted to store large amounts of oxygen in their bodies and resist high temperatures — thanks to both their homeworld and biological enhancements.
+### Slaves
 
-They discovered bioengineering thousands of years ago and use it on themselves and their slaves. Overuse has left them looking less like the original species and more like **fleshy abominations**. Augments usually mean enhanced senses, extra/modified limbs, or extreme mental capacity. They can make limited copies of other species through genetic modification and can **enslave entire populations** with the same bioengineering.
+The Virulon can make limited copies of other species through genetic modification and can **enslave entire populations** through bioengineering. Slave races are augmented for their purpose: factory workers get strength, extra limbs or temperature resistance, and soldiers get varying strength, mental capacity and limbs. **Every slave** gets a [mental inhibitor](Mental-Inhibitor) implanted in the spine (or equivalent), which severs the connection to the brain and controls all movement. Over time the body absorbs the implant, and it can't be removed without killing the host.
 
-- **Lifespan:** 100–120 human years (300+ on Kepler-186f). Usually only 1–2 offspring, so the actual Virulon population is tiny for their civilisation — but they still have huge industrial capacity and a large army.
-- **Foremen(?):** each planet's army/workforce is controlled by a single foreman whose sole purpose is keeping the workforce in check. When a foreman dies, the young of that generation journey to the homeworld, where one receives the **blessing of the monarch** — a neural implant linked to every other foreman and planet through massive planetary arrays. Afterwards they're all taken back to the homeworld and **sealed inside an orbiting signal amplifier**.
+## Government
 
-### Weaknesses
+A single **monarch** rules the whole species. Each planet's workforce and army is controlled by one **foreman**, whose sole purpose is keeping it in check.
 
-- Small population (fewer than 1,000 actual Virulon per planet).
-- Implants can be damaged or destroyed by large amounts of radiation or electrical charge.
-- Inflexible: it can take tens to hundreds of years to make soldiers with specific augments and/or new technology.
+When a foreman dies, the young of that generation travel to the homeworld. One of them receives the **blessing of the monarch**: a neural implant linked to every other foreman and planet through massive planetary arrays. Afterwards the rest are taken back to the homeworld and **sealed inside an orbiting signal amplifier**.
 
-### Bioengineering
+## History
 
-At a young age, every Virulon goes through an extreme set of tests on the homeworld to decide which biological and mechanical improvements they'll need. Each is then assigned a job by the planet's foreman and gets augments suited to it:
+- **~15,000 years before first contact with humanity:** the Virulon live in small rural communities on one planet.
+- **Industrial collapse:** overmining and extreme industrialisation destroy the homeworld's habitability and force them off it. The exodus demands adaptation faster than evolution allows, which drives bioengineering.
+- **Rise of the monarch:** after colonising their home system, the monarch uses bioengineered adaptations to take control of the entire species and drives mass expansion across many star systems.
+- **Civil war:** failed augments give rise to the [Resonant Virulon](Resonant-Virulon).
+- **Contact with Earth:** the Virulon arrive in the solar system and meet the [Remnant-Human Alliance](Remnant-Human-Alliance). They sign a treaty and make limited technology trades.
 
-- **Commanders** — improved senses, extra/better organs.
-- **Starship pilots** — extra limbs, larger lungs, better temperature resistance if exposed to space.
-- **All Virulon** — stronger immune systems, strength, vastly improved mental capacity.
+## Remote systems
 
-Slave races get augments to suit their purpose — factory workers get strength, extra limbs or temperature resistance; soldiers get varying strength, mental capacity and limbs. **All slaves** get **mental inhibitors** implanted into the spine (or equivalent), severing the connection to the brain and controlling all movement. Over time the body absorbs the implants, making them impossible to remove short of killing the slave.
+Outlying systems are left to sustain themselves, and their only contact with the homeworld is a convoy **once a century** to collect a **tithe to Adecron**. One is the [Cygnus System](Cygnus-System), whose capital **Ciroth** is devoted to bio-augment research. Virulon space outside Resonant control is referred to as **Ordinal**.
 
-### History
+## Weaknesses
 
-The Virulon date back **15,000 years** before first contact with humanity, living in small rural communities on a single planet. As their civilisation grew, overmining and extreme industrialisation destroyed the homeworld and pushed them off it. That exodus forced them to adapt much faster than evolution allows, which drove bioengineering research. After colonising their home system, their **monarch** rose to power, using bioengineered adaptations to take control of the entire species, and drove mass expansion across many star systems.
+- Very small population
+- Implants can be damaged or destroyed by large amounts of **radiation** or **electrical charge**
+- Inflexible: it can take tens to hundreds of years to produce soldiers with specific augments or new technology
 
-They recently arrived in our solar system, first meeting the Human-Remnant Alliance, forming a **treaty** and making limited technology trades.
+## Technology
 
-> **TODO:** Where does this fit on the [timeline](Timeline-Canon)?
-
-### Power
-
-Fusion reactors on massive space installations and surface bases, fission reactors in smaller craft, and crystal/nuclear diamond batteries for storage. See [Power and Production](Technology#power-and-production).
-
-### Political system
-
-> **TODO**
-
-## Species (B) — Resonant Virulon
-
-In a **civil war** with Species (A). They can pass memories down, like an immortal jellyfish. A Resonant Virulon is a cluster of flesh attached to a flat surface, and nearby Virulon become part of that planet's **hivemind**.
-
-They're a sort of tumour — the result of a failed augment in (A) breaking mentally. In the rare case the mind stays whole, that Virulon becomes a **"queen"** and the others on the planet become drones. Species (A) considers them "unholy", to be shot on sight.
-
-**Factions:**
-
-- **The Sole Hand** — Virulon changed after limb additions
-- **The Infinite Mind** — many-headed Virulon
+- **Power:** fusion reactors on massive space installations and surface bases, fission reactors in smaller craft, and crystal/nuclear diamond batteries for storage
+- **FTL:** perfected [stargates](Stargates) built from wormholes
+- **Military:** the [Athmai](Athmai) orbital drop fortification
 
 ## Language
 
-See [Languages](Languages#the-virulon).
-
-## Stories
-
-- [Discordant Purpose](Discordant-Purpose)
+See [Languages](Virulon-Language).

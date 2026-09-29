@@ -1,51 +1,32 @@
-**Timeline:** Canon · **Made up of:** multiple species
+**Type:** multi-species alliance · **Timeline:** Canon
 
-## Overview
+The Conglomerate is a joint force of alien species united to stop [the Ultimate Threat](The-Ultimate-Threat). Its goal is good, but its methods can do more damage than the threat itself.
 
-The Conglomerate is a joint force of alien species united to stop a larger threat — [the Ultimate Threat](The-Ultimate-Threat). It mainly uses extremely advanced **organic or bio-mechanical technology**.
+## Methods
 
-It goes planet to planet gathering resources, **prioritising planets with life** because its tech is bio-mechanical. It began by allying with the species it took resources from — but running out of time, and meeting species that fought back or weren't advanced enough to join, it started to **kill and take** instead. That's what happened to [the Remnants](The-Remnants).
+The Conglomerate moves from planet to planet gathering resources. It **prioritises planets with life**, because its technology is bio-mechanical and needs organic material.
 
-## At Earth
+It began by allying with the species whose resources it took, absorbing them as members. As time ran short, and as it met species that fought back or weren't advanced enough to join, it started to **kill and take** instead. A species it judges unfit is exterminated and its world strip-mined. That is what happened to [the Remnants](The-Remnants).
 
-The Conglomerate attacks without compromise to guarantee victory. At Earth, it realises the Remnant-Human alliance is strong enough that fighting would be a detour and a waste, so it **offers a compromise**: join, help fight the bigger threat, and give Earth's resources to the greater good. What happens next depends on the [timeline](Timelines).
+When a world pushes back hard, the Conglomerate usually **abandons** the troops it has on the ground rather than spend resources retrieving them or risk infiltration or infection.
 
-## Technology and power
+## Technology
 
-- Organic / bio-mechanical tech; late-war human mechs steal bio-tech from them (see [Mechs](Mechs)).
-- **Power:** Dyson spheres and other captured technology.
-- **FTL:** stole outdated stargate tech from the Remnant homeworld and made cheaper, more volatile copies (see [FTL](FTL)).
+- **Bio-mechanical and organic technology**, including bio-organic mechs linked directly to their pilots' brains. Humanity's [later-generation mechs](Later-Generation-Mechs) use bio-tech stolen from the Conglomerate.
+- **Power:** Dyson spheres and captured technology
+- **FTL:** cheaper, more volatile copies of outdated [stargate](Stargates) technology taken from the [Remnant homeworld](Remnant-Homeworld)
+- **Motherships** in orbit deploy ground forces
+- [Stasis](Stasis) for holding soldiers between deployments, and wormhole transport ships to carry them
 
 ## Member species
 
-*(There doesn't have to be this many — just put down ideas you have.)*
+- [Conglomerate Species A](Conglomerate-Species-A): a cold-dwelling silicon lifeform that fights inside methane-filled bio-mechs
+- Humanity, in the [EACO](Timeline-EACO) timeline
 
-### Species (a)
+## At Earth
 
-> **TODO:** Photo / name.
+The Conglomerate attacked Earth without compromise, expecting another easy victory. It met a Remnant-Human Alliance whose joint technology had improved enormously, so it offered a compromise: join, help fight the greater threat, and give up Earth's resources. See [The Conglomerate War](Conglomerate-War).
 
-**Silicon-based lifeform** that needs extremely cold temperatures. Off-planet it's always inside a **bio-organic mech** linked directly to its brain activity and will. The mech is filled with liquid methane (or another cold fluid) and heavily insulated.
+## Human opinion
 
-- Any breach flash-freezes whatever caused it and rapidly drops the interior temperature, killing the creature and damaging the mech's internals.
-- The mechs absorb impacts well thanks to organic malleability and survive multiple blows, but 1–2 tank shells would likely destroy one (depends where it's hit).
-- The species is mainly known by its mechs. At base it's extremely durable in the cold, but can't survive "warmer" temperatures **or** our atmosphere. Space is a good insulator, so it survives much longer outside its mech there.
-
-### Species (b)
-
-> **TODO:** Photo / description.
-
-### Species (c)
-
-> **TODO:** Photo / description.
-
-### Species (d)
-
-> **TODO:** Photo / description.
-
-## Political system
-
-> **TODO**
-
-## Visual references
-
-[Moodboard — possible Conglomerate mech/creature ideas](Moodboard#possible-conglomerate-mechcreature-ideas)
+Late in the war, as humanity learns what the Conglomerate is fighting and where humanity fits in the grand scheme of things, a growing number of humans come to sympathise with its goals.

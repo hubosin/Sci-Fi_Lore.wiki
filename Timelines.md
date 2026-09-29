@@ -2,22 +2,20 @@ The universe has one **Canon** history up to the Conglomerate's compromise offer
 
 ## Timeline tags
 
-Every story, event and lore page should say which timeline it belongs to. Use these tags:
+Every story and event is tagged with the timeline it belongs to.
 
 | Tag | Name | What it means | Page |
 |---|---|---|---|
 | **Canon** | Main timeline | The shared history everyone agrees on (up to the compromise offer). | [Canon Timeline](Timeline-Canon) |
-| **I-Line** | Bomb timeline | A bomb is sent after the Remnant fleet but is disarmed / detonated early. **Rejoins Canon** — stories set before or after this don't need to specify it. | [I-Line](Timeline-I-Line) |
+| **I-Line** | Bomb timeline | A bomb is sent after the Remnant fleet and is stopped before it reaches it. **Rejoins Canon**; events before and after it are identical to Canon. | [I-Line](Timeline-I-Line) |
 | **RHV** | Remnant-Human Victory | The Remnant-Human alliance refuses the offer and wins the war at Earth. | [RHV Timeline](Timeline-RHV) |
 | **EACO** | Earth Accepts Conglomerate Offer | Humanity accepts the offer, joins the Conglomerate and gives up Earth's resources. | [EACO Timeline](Timeline-EACO) |
-| **Red Line** *(placeholder name)* | Worst case | Humans destroy the Remnants, then lose to the Conglomerate alone. | [Red Line](Timeline-Red-Line) |
+| **Red Line** | Worst case | Humans destroy the Remnants, then lose to the Conglomerate alone. | [Red Line](Timeline-Red-Line) |
 | **N/A** | Unattached | Doesn't depend on any branch (e.g. other star systems). | — |
-
-> **Tip:** When you're not sure, write `Canon` and add a `> **TODO:**` note.
 
 ## Branch map
 
-Grey = Canon · Blue = I-Line · Red = worst case · Orange = possible endings. (This diagram is plain text — see [How to Edit](How-to-Edit#editing-the-timeline-diagram) to change it.)
+Grey = Canon · Blue = I-Line · Red = worst case · Orange = possible endings.
 
 ```mermaid
 flowchart TD
@@ -69,13 +67,6 @@ flowchart TD
     linkStyle 18,19 stroke:#e8912c,stroke-width:2px
 ```
 
-<details>
-<summary>Original timeline slide (for reference)</summary>
-
-![Original branching timeline slide](images/original-timeline-slide.png)
-
-</details>
-
 ## Dated events
 
-The full date-by-date alternate history lives on [Canon Timeline](Timeline-Canon).
+The full date-by-date history is on the [Canon Timeline](Timeline-Canon).

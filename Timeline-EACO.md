@@ -1,18 +1,15 @@
-**Timeline:** EACO — Earth Accepts Conglomerate Offer · [Branch map](Timelines)
+**Timeline:** EACO (Earth Accepts Conglomerate Offer) · [Branch map](Timelines)
 
-## What happens
+Humanity **accepts** the Conglomerate's offer. It joins the Conglomerate, helps fight [the Ultimate Threat](The-Ultimate-Threat), and hands over Earth's resources.
 
-Humanity **accepts** the Conglomerate's offer: it joins the Conglomerate, helps fight the bigger threat, and hands over Earth's resources.
+## Aftermath
 
-The Remnants would be heavily against this. Most of them **stay on Earth** with the humans who refuse to leave; some reluctantly follow the humans who join the Conglomerate.
+- Humans who join the Conglomerate leave Earth. Soldiers are held in **stasis** for later deployment to worlds that resist the Conglomerate.
+- The Remnants are heavily against the deal. A minority reluctantly follow the humans who leave, but most stay on Earth with the humans who refuse. Together they become [the Survivors](The-Survivors).
+- The Conglomerate strips Earth: the **oceans are drained** and almost the whole surface is mined. Nearly every landmark and sign of human life is erased.
+- The virus reaches Earth, but the Survivors' purely mechanical technology is immune to direct infection. With no bio-organics left to spread through, the virus mostly dies out, and the people who remain build up some immunity.
+- When a world pushes back hard enough, the Conglomerate **abandons its troops** there rather than risk resources, infiltration, or infection by retrieving them.
 
-## After
+## Stories
 
-- Humans who joined are shipped off-world; some soldiers are put into stasis for later deployment.
-- Earth is stripped: the **oceans are drained** and almost the whole surface is mined. Nearly all landmarks and signs of human life are gone.
-- Those who stayed — **the Survivors**, mostly Remnants plus holdout humans — keep fighting. Their non-organic, original Remnant-Human technology is immune to direct infection by [the Ultimate Threat](The-Ultimate-Threat), which makes it a great counter to the virus (the Conglomerate doesn't see it that way). Over time the virus mostly dies out on Earth, and the people left have built up some immunity.
-- When a planet pushes back hard, the Conglomerate usually **abandons its troops** there rather than risk resources, infiltration, or infection retrieving them.
-
-## Stories in this timeline
-
-- [Acceptance](Acceptance)
+- Acceptance (see [Stories](Stories))

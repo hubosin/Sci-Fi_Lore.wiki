@@ -1,13 +1,9 @@
-**Timeline:** Red Line — worst case *(placeholder name — rename it if you come up with something better)* · [Branch map](Timelines)
+**Timeline:** Red Line (the worst case) · [Branch map](Timelines)
 
-## What happens
+## Events
 
-1. After contact is established, the bomb detonates on the Remnant fleet / the human fleet attacks — **the Remnants go extinct**.
-2. Without the alliance, the Conglomerate deems humanity **unfit to join**. Because Earth is resource-rich, it goes to war with humanity. The Conglomerate would almost certainly win — humanity's only real chance is escape.
+1. After contact is made, the human fleet attacks the Remnant fleet (or the bomb of the [I-Line](Timeline-I-Line) reaches it), and **the Remnants go extinct**.
+2. Without the alliance, the Conglomerate judges humanity **unfit to join**. Earth is rich in resources, so the Conglomerate goes to war. Humanity's only real chance is escape.
 3. **Earth loses.** Humanity is wiped out and Earth's resources are taken.
 
-This ending can also be reached from Canon if the alliance loses the war after the compromise offer.
-
-## Stories in this timeline
-
-*None yet.* Use the [story template](Template-Story) to add one.
+The same ending is reached from Canon if the Remnant-Human Alliance loses the war after refusing the compromise.

@@ -1,31 +1,16 @@
-**Timeline:** Canon (war era onward)
+**Timeline:** Canon (Conglomerate War onward)
 
-## Generations
+Humanity's signature war machines, developed during the [Second Industrial Age](Second-Industrial-Age) and fielded through the [Conglomerate War](Conglomerate-War).
 
-| | Early generations | Later generations |
+| | [First-Generation Mechs](First-Generation-Mechs) | [Later-Generation Mechs](Later-Generation-Mechs) |
 |---|---|---|
-| **Built from** | Pure technology — designed by human + Remnant collaboration, constructed by humanity | Organic or organic-integrated bio-tech; late-war mechs integrate bio-tech **stolen from the Conglomerate** |
-| **Pilots** | Multiple pilots. Extensively trained, but technically anyone could pilot | A single pilot with specific genes, synced to a specific mech, **neural-linked** into the pilot's mind |
-| **Look** | Like military vehicles; practical | Humanoid — classic mechs (human proportions, hands, fingers, opposable thumbs to help the neural link) |
-| **Virus** | Immune to [the Ultimate Threat](The-Ultimate-Threat) (no organic parts) | Vulnerable — can be taken over and fused with their pilot |
+| **Origin** | Pure technology, designed jointly by humans and Remnants | Bio-organic. Late-war designs use bio-tech stolen from the Conglomerate |
+| **Crew** | Several pilots | One pilot, neural-linked |
+| **Shape** | Like military vehicles | Humanoid |
+| **The virus** | Immune | Vulnerable |
 
-> **Note (William):** "Generation zero" — see the concept images on the [Moodboard](Moodboard#generation-zero).
+## Related
 
-## After the war ([RHV](Timeline-RHV))
-
-Many mechs stay in service to kill scattered Conglomerate forces and help reconstruction. The early models, built only for combat, are decommissioned, and surviving first-generation pilots are honourably discharged (most first-gen pilots died in the war). When the virus arrives, the later-generation mechs become monsters.
-
-## Piloting a bio-tech mech
-
-The best description so far is in the [030](030) snippet: surgical implants in the neck and upper back, a tiny cockpit, cords plugged into the implants, and a cockpit flooded with breathable fluid.
-
-## Stories featuring mechs
-
-- [030](030)
-- [Embers in a Dead Flame](Embers-in-a-Dead-Flame)
-- [Tholanthanar](Tholanthanar)
-- [Acceptance](Acceptance)
-
-## Visual references
-
-[Moodboard — early mechs, later mechs, generation zero](Moodboard)
+- [Remnant Shells](Remnant-Shells): the Remnant equivalent
+- [Conglomerate Species A](Conglomerate-Species-A): pilots methane-filled bio-mechs
+- [The Outbreak](The-Outbreak)

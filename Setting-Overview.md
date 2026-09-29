@@ -1,33 +1,26 @@
-**Timeline:** Canon
+## Premise
+
+The universe is a **retrofuture**: history runs as we know it until the mid-1970s and then diverges. The Cold War is fought as a [science race](Science-Race) rather than an arms race. The space race never really ends, the USSR never dissolves, and the public stays fascinated by spaceflight after Apollo. By the early 1980s humanity has net-positive fusion, a space warship, and boots on Mars.
+
+In **September 1984**, the Europa probe *Aurora 2* sights an alien fleet near Jupiter. The fleet belongs to [the Remnants](The-Remnants), refugees whose homeworld was destroyed by [the Conglomerate](The-Conglomerate). After a short, one-sided clash the Remnants surrender, and within months the two species form the [Remnant-Human Alliance](Remnant-Human-Alliance). The Remnants warn that the Conglomerate will eventually come for Earth. See [First Contact](First-Contact).
+
+The alliance starts a [second industrial age](Second-Industrial-Age), building Remnant-Human technology for the coming war. Decades later a team watching through a [solar gravitational lens](Solar-Gravitational-Lens) confirms the Conglomerate fleet is on its way, and the [Conglomerate War](Conglomerate-War) begins.
+
+The Conglomerate expected to crush Earth the way it crushed the Remnants. The alliance turns out to be much stronger than that, so the Conglomerate offers a compromise: join, fight the greater threat, and give up Earth's resources. **History branches here.** See [Timelines](Timelines).
 
 ## Tech level
 
-**Anything that is physically possible.** For example: nuclear fusion, solar gravitational lenses, laser terraforming, asteroid and extraplanetary mining. See [Technology](Technology).
+Anything that is physically possible: nuclear fusion, solar gravitational lenses, laser terraforming, asteroid and extraplanetary mining. Everyday human life still looks and feels like the 1980s. The big leaps are in **military technology, weapons, spaceflight and power generation**. See [Technology](Technology).
 
-## Retrofuture (1980s)
+## Tone
 
-The space race never ended. First "invasion" fleet contact happens in **1984** via a probe orbiting Europa. The first alien race — [the Remnants](The-Remnants) — has advanced technology but not advanced weapons; the conflict ends almost immediately when they surrender (low casualties). The Remnants had been invaded by a second alien power, [the Conglomerate](The-Conglomerate), and fled to our solar system. Humanity has to cooperate with and harbour the Remnants and work together to defeat the Conglomerate.
-
-## Semi-present
-
-Using a [Solar Gravitational Lens](Other-Technology#solar-gravitational-lens), a team monitoring the Conglomerate sees its fleet moving toward Earth. The Conglomerate attacked the Remnants with no compromise to guarantee victory, and it would have done the same to Earth — but the Remnant-Human alliance has greatly improved both species' technology. Once the invasion starts, the Conglomerate realises this and **proposes a compromise**, because the only reason it's invading is to gather resources to stop a larger threat ([the Ultimate Threat](The-Ultimate-Threat) — possibly a virus similar to the Flood).
-
-From here the story [branches into different timelines](Timelines).
-
-## Factions within humanity (idea)
-
-During the early days of Remnant contact, there could be factions that:
-
-- **Don't believe the Remnants exist** — they think the military is using them as an excuse to overwork and underpay civilians for mass weapons manufacturing for a war against the USSR.
-- **Distrust the Remnants** — they fear the Remnants are manipulating humanity to get our weapons technology.
-- **Side with the Conglomerate's goals** once it arrives — more common near the end of the war, when people truly understand its goals and our place in the grand scheme of things.
-
-See also [Humanity](Humanity).
+The universe is grounded and mechanical. Human machines feel heavy and practical. The Conglomerate's bio-mechanical technology and [the Ultimate Threat](The-Ultimate-Threat) are monstrous and alien. War is never glorious: victories are short and paid for dearly.
 
 ## Major powers
 
-- [Humanity](Humanity)
-- [The Remnants](The-Remnants)
-- [The Conglomerate](The-Conglomerate)
-- [The Virulon](The-Virulon)
-- [Other species](Other-Species)
+| Power | Summary |
+|---|---|
+| [Humanity](Humanity) | Split between the pro-alliance bloc (NATO, the USSR, Japan and others) and an opposition bloc |
+| [The Remnants](The-Remnants) | Brilliant, fragile refugees living in mechanical [Shells](Remnant-Shells); about 14 million survivors |
+| [The Conglomerate](The-Conglomerate) | A multi-species alliance using bio-mechanical technology that strips living worlds for resources |
+| [The Virulon](The-Virulon) | A bioengineered empire from Kepler-186f, in civil war with the [Resonant Virulon](Resonant-Virulon) |

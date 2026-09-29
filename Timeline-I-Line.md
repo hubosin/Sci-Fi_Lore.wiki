@@ -1,20 +1,16 @@
-**Timeline:** I-Line (side-branch that **rejoins Canon**) · [Branch map](Timelines)
+**Timeline:** I-Line (rejoins Canon) · [Branch map](Timelines)
 
-> **Rule of thumb (Jack):** If your story takes place before or after the I-Line events, you don't need to specify it — the result is the same as Canon.
+In the I-Line, first contact goes worse before it goes better. Everything before the bomb launch, and everything after the Remnant fleet reaches Mars, is the same as [Canon](Timeline-Canon).
 
-## What changes
+## Events
 
-1. After the Remnant scout convoy is destroyed at Earth, a **small probe carrying an atomic bomb** is launched at the main Remnant ship. It's slow compared to Remnant ships but practically undetectable.
-2. The big Remnant ships can't just jump away — they're recharging after the jump into our system and in the wrong place at the wrong time. If the main ship blows, the chain reaction drags the rest of the fleet into Jupiter.
-3. While the bomb is en route, contact is made, languages are translated, and the Remnants go from attempting surrender to proposing an alliance.
-4. Humans don't have ships fast enough, and the Remnants can't find or disarm the bomb, so the Remnants send plans for a **small, fast ship**. A crew is picked from the major space-race nations (US, USSR, etc.).
-5. The bomb is **disarmed** — or, in the alternative, a crew member **sacrifices themself to set it off early**, and it's revealed that was the plan all along.
-6. The surviving crew escorts the Remnant fleet to its holding pattern over Mars → **back to Canon**.
+1. After the Remnant scout convoy is destroyed at Earth, a **small automated probe carrying an atomic bomb** is launched at the main Remnant ship. It is slow next to Remnant craft but practically undetectable. Destroying the main ship would set off a chain reaction pulling the rest of the fleet into Jupiter.
+2. The large Remnant ships can't escape. They are recharging after their jump into the solar system, and big ships need time and the right position between jumps.
+3. Because human spacecraft are slow, the bomb takes a long time to reach the fleet, with the whole affair lasting **up to two years** after first contact. Meanwhile the fleet stays near Jupiter harvesting its moons. Humans translate Remnant transmissions, and the Remnants attempt surrender and then propose an alliance, exchanging history, science, technology and language.
+4. Humanity has no ship fast enough to catch the bomb, and the Remnants can neither find nor disarm it. The Remnants send plans for a **small, fast ship**, and a crew is drawn from the major spacefaring nations (US, USSR and others).
+5. The crew reaches the bomb, and one of them sacrifices themself to **detonate it early**, saving the Remnant fleet.
+6. The surviving crew escorts the Remnant fleet to its holding pattern over Mars, and history rejoins **Canon**.
 
-## Stories in this timeline
+## Stories
 
-- [Bomb Defusal Crew](Bomb-Defusal-Crew)
-
-## See also
-
-- The dated version of these events and the discussion about travel time: [Canon Timeline](Timeline-Canon#first-contact-remnant)
+- Bomb Defusal Crew (see [Stories](Stories))

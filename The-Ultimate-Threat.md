@@ -1,20 +1,24 @@
-**Timeline:** Canon (arrives on Earth in [RHV](Timeline-RHV); present across the galaxy in all timelines)
+**Type:** virus · **Timeline:** Canon (reaches Earth in [RHV](Timeline-RHV) and [EACO](Timeline-EACO))
 
-The larger threat that the [Conglomerate](The-Conglomerate) is gathering resources to fight. It's still being designed — current front-runner is **a virus**, similar to the Flood.
+The greater threat that [the Conglomerate](The-Conglomerate) exists to fight, and the reason it strips worlds for resources. It takes the form of a **virus**.
 
-## What we know so far
+## Nature
 
-- It infects **bio-organic** technology. Later-generation mechs that come into contact with it turn into monsters, trap their pilots, and eventually **fuse** with them ([Embers in a Dead Flame](Embers-in-a-Dead-Flame), [Tholanthanar](Tholanthanar)).
-- It gains **intelligence and strategy** over time, especially when controlling mechs that had smarter pilots. Infected mechs adapt and join a larger **hivemind**.
-- It can apparently run a mech with **no pilot** at all — which could mean the "dead" ones come back.
-- Some pilots can build **resistance** to it after exposure and fight back with sheer willpower ([030](030), *Embers*, *Tholanthanar*).
-- **Pure technology** (early mechs, original Remnant-Human tech) is **immune** to direct infection, making it a great counter to the virus ([Acceptance](Acceptance)).
-- Mech use while infected works as an **allegory for drug use** in [030](030).
+- It infects **bio-organic** life and technology. Bio-mechanical machines are its main vector.
+- It takes control of infected hosts, mutates them, and fuses pilots with their machines into monsters.
+- Infected hosts link into a **hivemind** that gains intelligence and strategy over time, especially from hosts that were intelligent pilots.
+- It can drive a machine with **no pilot inside**, so a "dead" host may not stay dead.
+- Trace amounts can survive in storage, and a stored sample can restart an outbreak.
 
-## Idea: based on *corruption* from *The Three Gods*
+## Weaknesses
 
-The virus could be modelled on the *corruption* from Hudson's story *The Three Gods*: a virus created from the material of an "in-between" dimension, controlled by a hivemind-like intelligence (the **God of the In-between / the Void God**) that grows as more minds are infected. The first infected die horribly, then get back up with superhuman strength and speed and tear apart everything nearby.
+- **Purely mechanical technology is immune** to direct infection. That makes the original Remnant-Human technology a strong counter, though the Conglomerate doesn't see it that way.
+- Some individuals develop a **resistance** after exposure, and with enough willpower an infected pilot can take back control. See [The Outbreak](The-Outbreak#resistance).
+- Without bio-organics to spread through, and with cleansing and removal, it dies out, and survivors build up some immunity.
 
-Full background: **[The Three Gods (reference lore)](The-Three-Gods)**.
+## By timeline
 
-> **TODO:** Decide what the Ultimate Threat actually is, where it came from, and how it reaches Earth.
+| Timeline | Effect on Earth |
+|---|---|
+| [RHV](Timeline-RHV) | Arrives years after the war: [The Outbreak](The-Outbreak) |
+| [EACO](Timeline-EACO) | Reaches the stripped Earth and mostly dies out against the Survivors' mechanical tech |

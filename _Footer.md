@@ -1,1 +1,1 @@
-Timelines: [Canon](Timeline-Canon) · [I-Line](Timeline-I-Line) · [RHV](Timeline-RHV) · [EACO](Timeline-EACO) · [Red Line](Timeline-Red-Line) — New here? Read [How to Edit](How-to-Edit). **Don't delete — add alternatives underneath.**
+Timelines: [Canon](Timeline-Canon) · [I-Line](Timeline-I-Line) · [RHV](Timeline-RHV) · [EACO](Timeline-EACO) · [Red Line](Timeline-Red-Line)
