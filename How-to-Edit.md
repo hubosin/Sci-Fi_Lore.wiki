@@ -1,8 +1,5 @@
 Everything here is plain **Markdown** — the same formatting you'd use on Discord or Reddit. Click **Edit** at the top right of any page, change the text, and click **Save page**. That's it.
 
-## The golden rule
-
-> **Don't delete anything.** If you want to change an idea, add your alternative **next to or under the original** using an `Alternative` note, so we can go back if we change our minds. *(Jack)*
 
 ## Basic formatting
 
