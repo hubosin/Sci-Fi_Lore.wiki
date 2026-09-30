@@ -31,7 +31,7 @@
 - Space fauna
   - [Sonorous Leviathan](Sonorous-Leviathan)
 - Pathogens
-  - [The Ultimate Threat](The-Ultimate-Threat)
+  - [The disease](The-disease)
 
 **[Factions](Factions)**
 - Human
