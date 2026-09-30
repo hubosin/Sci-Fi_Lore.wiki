@@ -9,6 +9,19 @@ Humanity's signature war machines, developed during the [Second Industrial Age](
 | **Shape** | Like military vehicles | Humanoid |
 | **The virus** | Immune | Vulnerable |
 
+## Tech tree
+
+```tree tech right
+- War machines
+  - [First-Generation Mechs](First-Generation-Mechs) | pure tech · multi-crew
+    - Decommissioned after the war | RHV
+  - [Later-Generation Mechs](Later-Generation-Mechs) | bio-tech · neural-linked
+    - Conglomerate bio-tech | reverse-engineered
+    - Infected mechs | The Outbreak
+  - [Remnant Shells](Remnant-Shells) | Remnant bodies
+  - Conglomerate bio-mechs | [Species A](Conglomerate-Species-A)
+```
+
 ## Related
 
 - [Remnant Shells](Remnant-Shells): the Remnant equivalent

@@ -2,6 +2,21 @@
 
 A carbon-based species that remade itself through bioengineering and rules an empire of enslaved species. The Virulon are one species split by a civil war with the [Resonant Virulon](Resonant-Virulon).
 
+## Lineage
+
+```tree species
+- Virulon | Kepler-186f
+  - [The Virulon](The-Virulon) | Species A
+    - Monarch
+    - Foremen
+    - Augmented castes | commanders, pilots
+  - [Resonant Virulon](Resonant-Virulon) | Species B · failed augments
+    - The Sole Hand
+    - The Infinite Mind
+    - Queens
+      - Drones
+```
+
 ## Biology
 
 The Virulon come from [Kepler-186f](Kepler-186f), called **Adecron** (*Add-Eh-Cur-On*) in their language. They store large amounts of oxygen in their bodies and resist high temperatures, thanks both to their homeworld and to biological enhancement.
